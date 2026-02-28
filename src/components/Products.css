@@ -1,0 +1,56 @@
+/* SECTION */
+.products-section {
+  padding: 6rem 2.5rem;        /* py-24 px-10 */
+  background-color: #000000;   /* bg-black */
+}
+
+/* SECTION TITLE */
+.products-title {
+  font-size: 2.25rem;          /* text-4xl */
+  font-weight: 700;            /* font-bold */
+  text-align: center;          /* text-center */
+  color: #D4AF37;              /* falconGold */
+  margin-bottom: 4rem;         /* mb-16 */
+}
+
+/* GRID */
+.products-grid {
+  display: grid;
+  grid-template-columns: 1fr;  /* default mobile */
+  gap: 2.5rem;                 /* gap-10 */
+}
+
+/* Responsive (md:grid-cols-3) */
+@media (min-width: 768px) {
+  .products-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* PRODUCT CARD */
+.product-card {
+  background-color: #111827;   /* bg-gray-900 */
+  padding: 2rem;               /* p-8 */
+  border-radius: 1rem;         /* rounded-2xl */
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4); /* shadow-xl */
+  transition: transform 0.3s ease;
+}
+
+/* Hover effect */
+.product-card:hover {
+  transform: scale(1.05);      /* hover:scale-105 */
+}
+
+/* CARD TITLE */
+.product-card-title {
+  font-size: 1.5rem;           /* text-2xl */
+  font-weight: 600;            /* font-semibold */
+  margin-bottom: 1rem;         /* mb-4 */
+  color: #D4AF37;              /* falconGold */
+}
+
+/* CARD DESCRIPTION */
+.product-card-desc {
+  color: #9CA3AF;              /* text-gray-400 */
+  line-height: 1.6;
+}

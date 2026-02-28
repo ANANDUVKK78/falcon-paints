@@ -1,0 +1,24 @@
+/* SECTION */
+.contact-section {
+  padding-top: 6rem;            /* py-24 */
+  padding-bottom: 6rem;
+  padding-left: 2.5rem;         /* px-10 */
+  padding-right: 2.5rem;
+  background-color: #111827;    /* bg-gray-900 */
+  text-align: center;           /* text-center */
+}
+
+/* TITLE */
+.contact-title {
+  font-size: 2.25rem;           /* text-4xl */
+  font-weight: 700;             /* font-bold */
+  color: #D4AF37;               /* falconGold */
+  margin-bottom: 1.5rem;        /* mb-6 */
+}
+
+/* CONTACT TEXT */
+.contact-text {
+  font-size: 1.125rem;          /* text-lg */
+  color: #D1D5DB;               /* text-gray-300 */
+  line-height: 1.8;
+}
